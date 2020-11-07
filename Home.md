@@ -5,5 +5,7 @@ Please check out our:
 
 * [**Process Journal**: Theme](https://github.com/qnf613/RustLaboratory-QuakeMap/wiki/Theme)
 * [**Process Journal**: Enemies](https://github.com/qnf613/RustyLaboratory-QuakeMap/wiki/Enemies)
+* [**Process Journal**: Area](https://github.com/qnf613/RustLaboratory-QuakeMap/wiki/Area)
+* [**Process Journal**: Bubble diagram](https://github.com/qnf613/RustLaboratory-QuakeMap/wiki/Bubble diagram)
 
 Or, see the automated table of contents to the right for our complete documentation.
