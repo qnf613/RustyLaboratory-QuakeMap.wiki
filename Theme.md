@@ -1,3 +1,5 @@
+## 2020-11-05] decide what textures that I will use in the Rusty Laboratory
+
 The theme of this Quake Single Player Level Design Project is an old biomedical laboratory. The setting of the times is modern-future, but it has detailed settings that the facilities have been closed due to the overrun of monsters born after repeated biomass tests a long time ago. Therefore, textures are modern or futuristic feel, but most of them are rusty or faded.
 
 Texture lists)
