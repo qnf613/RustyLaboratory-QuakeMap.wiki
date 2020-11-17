@@ -4,7 +4,7 @@
 
 2. Cafeteria: Two combat encounters; introduce Ranged enemies; Entering the center of the room will result in the first encounter with one ranged enemy, and if you killed both enemies, an additional encounter will happen at the exit of the room.
 
-3. Detention ward: Four combat encounters; introduce the Melee and Swarmer enemies; divided into several sections within the area (including vertical fight section), so you have to find and press all the buttons to move on to the next area (Lab room); the path back to the main hall closes off somehow.
+3. Confinement ward: Four combat encounters; introduce the Melee and Swarmer enemies; divided into several sections within the area (including vertical fight section), so you have to find and press all the buttons to move on to the next area (Lab room); the path back to the main hall closes off somehow.
 
 4. Lab room: Two combat encounters; introduce the Heavy Enemy; the path back to the detention ward will be blocked when you enter into this area as same as the previous area; allows you to return to the main hall through keys (or buttons) found in this area (one-way).
 
