@@ -1,4 +1,4 @@
-## 2020-11-05] decide what enemy entities that I will use in the Rusty Laboratory
+## Decide what enemy entities that I will use in the Rusty Laboratory
 
 * Ranged: An enemy that stands still and shoots at the player.
 
