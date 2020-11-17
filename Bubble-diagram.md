@@ -10,7 +10,7 @@ The normal straight line is a two-way route and the arrow line is a one-way rout
 
 1. Entrance + Main Hall
 2. Cafeteria
-3. Detention ward
+3. Confinement ward
 4. Lab room
 5. Director's office
 6. Monitor room
