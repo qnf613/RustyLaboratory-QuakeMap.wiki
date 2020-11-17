@@ -1,4 +1,4 @@
-## 2020-11-08] bubble diagram to shows up the paths of the Rusty Laboratory
+## Bubble diagram to shows up the paths of the Rusty Laboratory
 
 If you haven't check up the Area page yet, please visit there first.
 
