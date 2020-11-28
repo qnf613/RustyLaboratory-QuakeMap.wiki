@@ -42,7 +42,7 @@ In the field of game design, it is very important to set the metrics in the actu
 
 10. What is the max angle of a ramp you want to use?
 
-     A. 45°
+     A. 60°, I will use this angle to limit the player's pathway.
 
 11. How tall are ceilings in a basic hallway / room?
 
