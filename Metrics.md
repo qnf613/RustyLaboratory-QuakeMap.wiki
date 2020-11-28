@@ -50,7 +50,7 @@ In the field of game design, it is very important to set the metrics in the actu
 
 12. How tall are ceilings in a confined hallway / small room?
 
-     A. 128 Quake units tall.
+     A. 160 Quake units tall.
 
 13. How long is a short hallway / small room?
 
