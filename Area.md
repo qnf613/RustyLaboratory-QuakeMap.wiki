@@ -1,5 +1,7 @@
 ## Areas that will exist in the Rusty Laboratory
 
+Most levels consist of several areas. On this page, I want to explain the seven areas that will be created in the Rusty Laboratory.
+# 
 1. Entrance + Main Hall: Start of level; safe—no enemies until the last phase of the level; this will be a central area connecting other areas and the entrance will be locked; during the escape phase (the last phase of the level), there will be four encounters using all four enemies types.
 
 2. Cafeteria: Two combat encounters; introduce Ranged enemies; Entering the center of the room will result in the first encounter with one ranged enemy, and if you killed both enemies, an additional encounter will happen at the exit of the room.
