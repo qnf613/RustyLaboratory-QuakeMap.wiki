@@ -9,6 +9,6 @@ Please check out our:
 * [**Process Journal**: Bubble diagram](https://github.com/qnf613/RustLaboratory-QuakeMap/wiki/Bubble-diagram)
 * [**Process Journal**: Topdown](https://github.com/qnf613/RustyLaboratory-QuakeMap/wiki/Topdown-and-gameplay-walkthrough)
 * [**Process Journal**: Metrics](https://github.com/qnf613/RustyLaboratory-QuakeMap/wiki/Metrics)
-* [**Process Journal**: Greybox]()
+* [**Process Journal**: Greybox](https://github.com/qnf613/RustyLaboratory-QuakeMap/wiki/Greybox)
 
 Or, see the automated table of contents to the right for our complete documentation.
