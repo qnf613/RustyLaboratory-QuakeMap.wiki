@@ -5,6 +5,6 @@ I made all the areas and passages in order of floor - wall - door frame - ceilin
 
 Although not all regions have detailed plans yet, the most important thing I think about my level is that each region provides different feelings/experiences. To that end, each area will be constructed as differently as possible (Covers are not included in this stage because the covers are directly related to the encounter, so I need to be more concerned about the placement).
 
-**Video link** (click image below)
+**Walk through video link** (click image below)
 
 [![](http://img.youtube.com/vi/N32CC33lKxY/0.jpg)](http://www.youtube.com/watch?v=N32CC33lKxY)
