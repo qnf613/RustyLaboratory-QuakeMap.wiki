@@ -60,6 +60,6 @@ In the field of game design, it is very important to set the metrics in the actu
 
      A. Around 768 Quake units long.
 
-**Video commentary link.**
+**Video commentary link.** (click the image below!)
 
 [![thum](http://img.youtube.com/vi/dBG9gjq0bio/0.jpg)](https://youtu.be/dBG9gjq0bio)
