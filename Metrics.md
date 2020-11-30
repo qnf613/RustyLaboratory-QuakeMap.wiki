@@ -59,3 +59,7 @@ In the field of game design, it is very important to set the metrics in the actu
 14. How long is a long hallway / big room?
 
      A. Around 768 Quake units long.
+
+**Video commentary link.**
+
+[![thum](http://img.youtube.com/vi/dBG9gjq0bio/0.jpg)](https://youtu.be/dBG9gjq0bio)
