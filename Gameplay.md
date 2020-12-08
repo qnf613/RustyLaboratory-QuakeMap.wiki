@@ -1,0 +1,2 @@
+This time, it is almost the final phase of the development period, which is the gameplay implementation stage that can be said to be the core of the level design. At this phase, we designers continue to revise the planned level, flows, and details by implementing countless self play-tests.
+#
