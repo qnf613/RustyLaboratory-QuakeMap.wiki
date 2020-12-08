@@ -10,5 +10,6 @@ Please check out our:
 * [**Process Journal**: Topdown](https://github.com/qnf613/RustyLaboratory-QuakeMap/wiki/Topdown-and-gameplay-walkthrough)
 * [**Process Journal**: Metrics](https://github.com/qnf613/RustyLaboratory-QuakeMap/wiki/Metrics)
 * [**Process Journal**: Greybox](https://github.com/qnf613/RustyLaboratory-QuakeMap/wiki/Greybox)
+* [**Process Journal**: Gameplay](https://github.com/qnf613/RustyLaboratory-QuakeMap/wiki/Gameplay)
 
 Or, see the automated table of contents to the right for our complete documentation.
