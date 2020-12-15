@@ -1,8 +1,8 @@
 ## Bubble diagram to shows up the paths of the Rusty Laboratory
 
-If you haven't check up the Area page yet, please visit there first.
+If you haven't check up the Areas page yet, please visit there first.
 
-[Click here to go Area page](https://github.com/qnf613/RustLaboratory-QuakeMap/wiki/Area)
+[Click here to go Areas page](https://github.com/qnf613/RustLaboratory-QuakeMap/wiki/Areas)
 
 This is the bubble diagram that shows up the paths between each area.
 
