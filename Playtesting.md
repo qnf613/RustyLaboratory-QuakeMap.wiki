@@ -16,3 +16,5 @@ Fortunately, I was able to get a positive response. Based on priority, the impro
 * Add hints of progress in area 3.
 * Add landmarks or decorative/architectural elements to area 1.
 * Explore and apply additional appropriate textures to the concept of the level.
+
+## Playtesting 2
