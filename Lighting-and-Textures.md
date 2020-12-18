@@ -18,3 +18,4 @@ However, some areas of high importance (not in real gameplay, I meant as a conce
 ![screenshot2](https://user-images.githubusercontent.com/57201883/102663802-2a1d9f80-4147-11eb-8524-163b22da0938.PNG)
 ![screenshot2-2](https://user-images.githubusercontent.com/57201883/102663805-2b4ecc80-4147-11eb-81d0-028d9ee28fbc.PNG)
 
+To do it, I watched dumptruck_ds' advanced lighting tutorial video and adjust the delay of the light entity, I was successfully made a tension that I want to provide to players.  
