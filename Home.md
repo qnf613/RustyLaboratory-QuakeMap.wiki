@@ -11,6 +11,7 @@ Please check out our:
 * [**Process Journal**: Metrics](https://github.com/qnf613/RustyLaboratory-QuakeMap/wiki/Metrics)
 * [**Process Journal**: Greybox](https://github.com/qnf613/RustyLaboratory-QuakeMap/wiki/Greybox)
 * [**Process Journal**: Gameplay](https://github.com/qnf613/RustyLaboratory-QuakeMap/wiki/Gameplay) 
-* [**Process Journal**: Playtesting](https://github.com/qnf613/RustyLaboratory-QuakeMap/wiki/Playtesting) newest page!
+* [**Process Journal**: Playtesting](https://github.com/qnf613/RustyLaboratory-QuakeMap/wiki/Playtesting) 
+* [**Process Journal**: Lighting & Textures](https://github.com/qnf613/RustyLaboratory-QuakeMap/wiki/Lighting-and-Textures)newest page!
 
 Or, see the automated table of contents to the right for our complete documentation.
