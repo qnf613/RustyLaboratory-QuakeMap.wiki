@@ -1,7 +1,7 @@
 The playtest is to test the game at the development stage before it is released to see if the game works properly and/or if there are parts that need adjustment. I focused on whether users can proceed without difficulty in playing the game. I collected feedback from playtesters and will apply feedbacks that common.
 
 
-## Playtesting 1
+## Playtesting 1 - 2020/12/10
 
 I conducted a playtest with each of the three play-testers and asked them to do a survey. The following pictures are the results.
 
